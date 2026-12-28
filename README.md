@@ -87,7 +87,7 @@ I'm especially interested in applications of AI in <b>space, remote sensing and 
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-<img src="https://github-readme-stats.shion.dev/api?username=Shivi-Srivastava-4444&theme=dark&hide_border=true&include_all_commits=false&count_private=false">
+<img src="https://github-readme-stats.shion.dev/api?username=Shivi-Srivastava-4444&theme=dark&hide_border=true&include_all_commits=true&count_private=true">
 </p>
 
 <p align="center">
@@ -95,7 +95,7 @@ I'm especially interested in applications of AI in <b>space, remote sensing and 
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Shivi-Srivastava-4444&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Shivi-Srivastava-4444&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact">
 </p>
 
 
